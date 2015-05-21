@@ -4,7 +4,7 @@ Pyblish RPC is the successor to Pyblish Endpoint.
 <br>
 <br>
 
-### Motivation
+## Motivation
 
 The reasoning below can be summarized by:
 
@@ -39,7 +39,7 @@ It became clear that though resources and RESTful is intuitive and extensible, a
 <br>
 <br>
 
-### The Solution
+## The Solution
 
 RPC creates a direct link between client and server. It means we are able to fully mirror the existing Pyblish API and provide clients with an identical experience - interface-wise. There is of course the remaining issue supported data types, which means primarily JSON-compatible data is able to cross over.
 
